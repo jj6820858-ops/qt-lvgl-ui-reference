@@ -1,6 +1,6 @@
 # Qt / LVGL 开源界面图鉴
 
-共收录 **22 个有图片的项目或组件**：Qt 10 项，LVGL 12 项。点“查看源码”进入本仓库快照，点“上游项目”查看原作者说明及更新。
+共收录 **23 个有图片的项目或组件**：Qt 11 项，LVGL 12 项。点“查看源码”进入本仓库快照，点“上游项目”查看原作者说明及更新。
 
 另有 **9 个 ESP32 专题案例**：[查看 ESP32 LVGL 图鉴](ESP32-LVGL图鉴.md)。
 
@@ -10,6 +10,7 @@
 
 | 分类 | 界面 | 技术及限制 | 许可证 |
 | --- | --- | --- | --- |
+| Qt | [频率计工作台](qt/FrequencyDesk/) | Qt 6.8.3 / QML，串口采集与离线回放 | 工程未声明 |
 | Qt | [Qt 工业仪表与控件展示](qt/QtIndustrialWidgets/) | Qt 6 / C++17；组件图库和示例 | MIT / 第三方素材另见上游 |
 | Qt | [Qt 汽车仪表](qt/Dashboard/) | Qt 5 / QML；图片为界面底图，运行时会叠加动态控件 | MIT |
 | LVGL | [航空雷达信息屏](lvgl/esp32flight/) | ESP32-S3 / LVGL 8；地图与数据涉及第三方来源 | MIT / 第三方素材另见上游 |
@@ -34,6 +35,14 @@
 | LVGL | [小组件、键盘与设置页](lvgl/CYD-Dashboard/) | ESP32 CYD / LVGL；板级子模块未包含，参见上游 | MIT |
 
 ## Qt 图鉴
+
+### 频率计工作台
+
+![频率计工作台的历史回放与样本详情](previews/FrequencyDesk-history.png)
+
+Windows 运行截图。趋势图和样本详情对应同一条历史记录，拖框可以放大局部波动。
+
+[查看源码](qt/FrequencyDesk/) · [完整工程](https://github.com/jj6820858-ops/gd32fqo3c8t6/tree/c234d630966f2e652ba6f1aef83653664973725d)
 
 ### Qt 工业仪表与控件展示
 

@@ -328,5 +328,18 @@
     "preview": "lvgl/ESP32-Weather-Station/weather-station-display.jpg",
     "preview_type": "上游实机显示照片",
     "board_and_constraints": "ESP32 / ILI9341 2.8 英寸 240×320 / LVGL 8.3.11 / PlatformIO；天气服务和 Wi-Fi 需自行配置"
+  },
+  {
+    "path": "qt/FrequencyDesk",
+    "upstream": "https://github.com/jj6820858-ops/gd32fqo3c8t6",
+    "commit": "c234d630966f2e652ba6f1aef83653664973725d",
+    "source_paths": [
+      "workstation",
+      "tools/prepare_meter.py"
+    ],
+    "license": "工程未声明",
+    "tracked_files": 20,
+    "preview": "previews/FrequencyDesk-history.png",
+    "preview_type": "Windows 历史记录页运行截图"
   }
 ]
